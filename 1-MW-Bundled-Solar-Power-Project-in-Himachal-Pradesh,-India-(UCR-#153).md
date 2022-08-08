@@ -4,3 +4,27 @@ ____________
 ![](https://www.ucarbonregistry.io/images/frontend/images/logo.png)
 __________
 Registry: UCR
+__
+Issuance Date: 08/08/2022
+
+Total CoUs Issued: 3831
+
+Serial Number: 0001-000001-000851-UCR-CoU-IN-153-16052019-31122019
+
+Vintage Year: 2019
+
+CoU's Available: 851
+
+Serial Number: 0001-000852-002351-UCR-CoU-IN-153-01012020-31122020
+
+Vintage Year: 2020
+
+CoU's Available: 1,500
+
+Serial Number: 0001-002544-003831-UCR-CoU-IN-153-01012021-31122021
+
+Vintage Year: 2021
+
+CoU's Available: 1,288
+_____________
+
